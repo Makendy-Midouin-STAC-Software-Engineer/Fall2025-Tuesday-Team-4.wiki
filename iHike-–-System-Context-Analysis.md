@@ -20,7 +20,7 @@ iHike is a web application that provides an interactive map of hiking trails acr
 Based on our context analysis, we’ve identified these major functionality areas:
 
 1. **Interactive Trail Map**: Display an interactive map of New York hiking trails with clickable points/paths.  
-2. **Trail Information Management**: Provide trail details (name, length, estimated completion time, location) and allow admins to update/manage this information.  
+2. **Trail Information Management**: Provide trail details (name, length, estimated completion time, location) to hikers when clicked and allow admins to update/manage this information.  
 3. **Search & Filter Functionality**: Allow users to search and filter trails by distance or location to find trails suited to their needs.
 
 ## Information Flows

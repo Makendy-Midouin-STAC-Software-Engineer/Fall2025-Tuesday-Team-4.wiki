@@ -1,5 +1,3 @@
-# iHike – System Context Analysis
-
 ## Project Overview
 iHike is a web application that provides an interactive map of hiking trails across New York. The platform allows users to easily discover trails, view essential details (such as trail length, estimated completion time, and location), and search or filter based on preferences. Administrators manage the trail information to ensure accuracy, while the system connects to external data sources to provide map functionality. The purpose of iHike is to create a clean, user-friendly platform for hikers to plan their outdoor activities efficiently.
 
